@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile</title>
+<link rel="stylesheet" href="CSS/style.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+<script src="js/profile.js"></script>
+</head>
+<body>
+<div class="container">
+    <div class="profile-box mx-auto mt-5 p-4 shadow-sm">
+        <h3 class="text-center mb-3">Your Profile</h3>
+        <div id="alertbox" class="alert d-none"></div>
+        <div class="mb-3">
+            <label class="form-label">Full Name:</label>
+            <p id="fullname"></p>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Email:</label>
+            <p id="email"></p>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Other Info:</label>
+            <p id="otherinfo"></p>
+        </div>
+        <button id="logoutBtn" class="btn btn-danger w-100">Logout</button>
+    </div>
+</div>
+</body>
+</html>
